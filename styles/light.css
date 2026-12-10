@@ -1,1 +1,35 @@
-:root.theme-light,:root.theme-auto{--background-color:#fff1f7;--text-color:#353430;--accent-color:#ff8dcb;--heading-color:#ffc2e6;--heading-shadow-color:#ff8dcb;--cover-image:url("../images/cover-image-light.png");--page-image:url("../images/cover-image.png");--rec-color:#ff8dcb;--corner-color:#353430}.theme-light .page,.theme-auto .page{background-color:var(--background-color);color:var(--text-color)}@media(prefers-color-scheme:dark){:root.theme-auto{--background-color:#000028;--text-color:#f1b2ce;--accent-color:#ff0070;--heading-color:#db00ff;--heading-shadow-color:#ff0070;--cover-image:url("../images/cover-image-dark.png");--page-image:url("../images/cover-image.png");--rec-color:#ff0070;--corner-color:#ff0070}}
+:root.theme-light {
+  --background-color: #fff1f7;
+  --text-color: #353430;
+  --accent-color: #ff8dcb;
+  --heading-color: #ffc2e6;
+  --heading-shadow-color: #ff8dcb;
+  --cover-image: url("../images/cover-image-light.png");
+  --page-image: url("../images/cover-image.png");
+  --rec-color: #ff8dcb;
+  --corner-color: #353430;
+}
+
+.theme-light .page {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+@media (prefers-color-scheme: light) {
+  :root.theme-auto {
+    --background-color: #fff1f7;
+    --text-color: #353430;
+    --accent-color: #ff8dcb;
+    --heading-color: #ffc2e6;
+    --heading-shadow-color: #ff8dcb;
+    --cover-image: url("../images/cover-image-light.png");
+    --page-image: url("../images/cover-image.png");
+    --rec-color: #ff8dcb;
+    --corner-color: #353430;
+  }
+
+  .theme-auto .page {
+    background-color: var(--background-color);
+    color: var(--text-color);
+  }
+}
