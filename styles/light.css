@@ -10,9 +10,8 @@
   --corner-color: #353430;
 }
 
-.theme-light .page {
-  background-color: var(--background-color);
-  color: var(--text-color);
+.theme-light .header__rec {
+  display: none;
 }
 
 @media (prefers-color-scheme: light) {
@@ -28,8 +27,7 @@
     --corner-color: #353430;
   }
 
-  .theme-auto .page {
-    background-color: var(--background-color);
-    color: var(--text-color);
+  .theme-auto .header__rec {
+    display: none;
   }
 }
